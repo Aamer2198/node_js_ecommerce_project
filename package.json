@@ -1,0 +1,24 @@
+{
+  "name": "ecomerce-app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "author": "Aamer",
+  "license": "ISC",
+  "description": "ecommerce App",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "colors": "^1.4.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-formidable": "^1.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.16.5",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10",
+    "slugify": "^1.6.6"
+  }
+}
